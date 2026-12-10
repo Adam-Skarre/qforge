@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qforge"
+version = "0.1.0"
+description = "Quantum algorithms from first principles: a NumPy statevector/density-matrix simulator with Shor, Grover, QPE, VQE (molecular chemistry from scratch) and QAOA."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Adam Skarre" }]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+keywords = ["quantum computing", "quantum algorithms", "simulator", "shor", "grover", "vqe", "qaoa"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Intended Audience :: Science/Research",
+]
+
+[project.optional-dependencies]
+plots = ["matplotlib>=3.7"]
+dev = ["pytest>=7", "ruff>=0.4", "matplotlib>=3.7", "qiskit>=1.0"]
+
+[project.scripts]
+qforge = "qforge.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = ["slow: longer-running end-to-end checks"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "N", "SIM", "RUF"]
+ignore = ["E741", "N802", "N803", "N806", "N812", "RUF001", "RUF002", "RUF003", "RUF005", "RUF022", "RUF046", "SIM108"]
