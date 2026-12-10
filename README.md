@@ -4,10 +4,9 @@
 
 **Quantum algorithms from first principles.**
 
-A quantum-computing toolkit written from scratch in NumPy: a statevector and density-matrix simulator,<br>
-noise channels, Pauli algebra, and working implementations of the canonical quantum algorithms,<br>
-from Deutsch–Jozsa to Shor's factoring, VQE molecular chemistry and QAOA.
+A quantum-computing toolkit written from scratch in NumPy: a statevector and density-matrix simulator, noise channels, Pauli algebra, and working implementations of the canonical quantum algorithms, from Deutsch–Jozsa to Shor's factoring, VQE molecular chemistry and QAOA.
 
+[![CI](https://github.com/Adam-Skarre/qforge/actions/workflows/ci.yml/badge.svg)](https://github.com/Adam-Skarre/qforge/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-257de0)
 ![Tests](https://img.shields.io/badge/tests-365%20passing-00b894)
 ![Cross-checked](https://img.shields.io/badge/cross--checked%20against-Qiskit-6a4ce2)
